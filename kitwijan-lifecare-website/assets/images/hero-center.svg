@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="55%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="navyRoof" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06152B"/>
+      <stop offset="100%" stop-color="#13315C"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CCFBF1"/>
+      <stop offset="100%" stop-color="#99F6E4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Soft Sun -->
+  <rect width="960" height="720" fill="url(#sky)"/>
+  <circle cx="805" cy="120" r="58" fill="#FEF3C7" opacity="0.85"/>
+  <circle cx="805" cy="120" r="88" fill="#FEF3C7" opacity="0.35"/>
+
+  <!-- Background Trees -->
+  <ellipse cx="130" cy="400" rx="95" ry="125" fill="#99F6E4" opacity="0.65"/>
+  <ellipse cx="835" cy="390" rx="105" ry="135" fill="#A7F3D0" opacity="0.65"/>
+
+  <!-- Main Modern Clinical Building -->
+  <rect x="130" y="170" width="700" height="330" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="120" y="156" width="720" height="34" rx="10" fill="url(#navyRoof)"/>
+  <rect x="120" y="186" width="720" height="5" fill="#14B8A6"/>
+
+  <!-- Upper Floor Glass Facade -->
+  <rect x="165" y="212" width="630" height="118" rx="10" fill="url(#glass)" stroke="#94A3B8" stroke-width="1.5"/>
+  <g stroke="#FFFFFF" stroke-width="3" opacity="0.85">
+    <line x1="270" y1="212" x2="270" y2="330"/>
+    <line x1="375" y1="212" x2="375" y2="330"/>
+    <line x1="480" y1="212" x2="480" y2="330"/>
+    <line x1="585" y1="212" x2="585" y2="330"/>
+    <line x1="690" y1="212" x2="690" y2="330"/>
+  </g>
+
+  <!-- Ground Floor Atrium & Entrance Canopy -->
+  <rect x="165" y="352" width="630" height="148" fill="#F8FAFC"/>
+  <rect x="200" y="366" width="170" height="114" rx="8" fill="url(#glass)" stroke="#CBD5E1"/>
+  <rect x="590" y="366" width="170" height="114" rx="8" fill="url(#glass)" stroke="#CBD5E1"/>
+
+  <!-- Central Glass Canopy & Signage -->
+  <rect x="370" y="344" width="220" height="44" rx="8" fill="#0B2545"/>
+  <rect x="378" y="352" width="28" height="28" rx="7" fill="#14B8A6"/>
+  <path d="M390 359H394V364H399V368H394V373H390V368H385V364H390V359Z" fill="#FFFFFF"/>
+  <text x="416" y="366" font-family="Prompt, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">KITWICHAN LIFE CARE</text>
+  <text x="416" y="381" font-family="Prompt, sans-serif" font-size="10" fill="#5EEAD4">ศูนย์ดูแลผู้สูงอายุ 24 ชม.</text>
+
+  <!-- Sliding Glass Entrance Doors -->
+  <rect x="405" y="396" width="150" height="104" rx="4" fill="#E0F2FE" stroke="#0B2545" stroke-width="2"/>
+  <line x1="480" y1="396" x2="480" y2="500" stroke="#0B2545" stroke-width="2"/>
+
+  <!-- Accessible Courtyard Walkway & Healing Garden -->
+  <rect x="0" y="500" width="960" height="220" fill="url(#lawn)"/>
+  <path d="M360 500H600L680 720H280L360 500Z" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M405 500H555L600 720H360L405 500Z" fill="#FFFFFF"/>
+
+  <!-- Courtyard Greenery & Benches -->
+  <circle cx="220" cy="545" r="38" fill="#0D9488" opacity="0.85"/>
+  <circle cx="265" cy="560" r="28" fill="#14B8A6" opacity="0.85"/>
+  <circle cx="740" cy="545" r="38" fill="#0D9488" opacity="0.85"/>
+  <circle cx="695" cy="560" r="28" fill="#14B8A6" opacity="0.85"/>
+
+  <!-- Clinical Badge Overlay Bottom Right -->
+  <rect x="650" y="618" width="270" height="72" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="686" cy="654" r="18" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <path d="M686 646V662M678 654H694" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="716" y="649" font-family="Prompt, sans-serif" font-size="14" font-weight="700" fill="#0B2545">24/7 Clinical Sanctuary</text>
+  <text x="716" y="669" font-family="Prompt, sans-serif" font-size="12" fill="#475569">Wheelchair &amp; Ambulance Ready</text>
+</svg>

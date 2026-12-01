@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <!-- Emblem Shield + Lotus Care Cross -->
+  <rect x="2" y="4" width="48" height="48" rx="13" fill="#0B2545"/>
+  <path d="M26 11.5C18.5 11.5 13 17.5 13 25.5C13 34.5 20.5 41 26 43C31.5 41 39 34.5 39 25.5C39 17.5 33.5 11.5 26 11.5Z" fill="#13315C" stroke="#14B8A6" stroke-width="2"/>
+  <path d="M23.75 18.5H28.25V23.75H33.5V28.25H28.25V33.5H23.75V28.25H18.5V23.75H23.75V18.5Z" fill="#FFFFFF"/>
+  <path d="M18.5 35.5C21 37.8 23.6 39.2 26 39.9C28.4 39.2 31 37.8 33.5 35.5" stroke="#14B8A6" stroke-width="2" stroke-linecap="round"/>
+  <!-- Typography Lockup -->
+  <text x="62" y="25" font-family="'Prompt', 'Noto Sans Thai', sans-serif" font-size="16" font-weight="700" fill="#0B2545" letter-spacing="-0.2">กิจวิจาร์ณไลฟ์แคร์</text>
+  <text x="62" y="43" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="#0D9488" letter-spacing="1.8">KITWIJAN LIFE CARE</text>
+</svg>

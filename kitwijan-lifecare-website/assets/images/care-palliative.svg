@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <!-- Sheer Curtain Window -->
+  <rect x="440" y="34" width="310" height="240" rx="12" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="440" y="34" width="95" height="240" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="655" y="34" width="95" height="240" fill="#FFFFFF" opacity="0.65"/>
+
+  <!-- Floor -->
+  <rect x="0" y="395" width="800" height="105" fill="#E2E8F0"/>
+
+  <!-- Medical Headwall Panel (Oxygen + Suction + Nurse Call) -->
+  <rect x="75" y="155" width="310" height="72" rx="10" fill="#0B2545"/>
+  <circle cx="120" cy="191" r="14" fill="#14B8A6"/>
+  <text x="113" y="195" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">O₂</text>
+  <circle cx="168" cy="191" r="14" fill="#38BDF8"/>
+  <text x="157" y="195" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" fill="#0B2545">VAC</text>
+  <rect x="206" y="177" width="150" height="28" rx="6" fill="#13315C"/>
+  <text x="220" y="195" font-family="Prompt, sans-serif" font-size="11" font-weight="600" fill="#5EEAD4">Turning Timer: Every 2h</text>
+
+  <!-- 5-Function ICU Electric Bed & Anti-Bedsore Air Mattress -->
+  <rect x="90" y="255" width="375" height="130" rx="14" fill="#FFFFFF" stroke="#0B2545" stroke-width="2.5"/>
+  <!-- Air Mattress Cells -->
+  <g fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2">
+    <rect x="108" y="265" width="34" height="28" rx="6"/>
+    <rect x="146" y="265" width="34" height="28" rx="6"/>
+    <rect x="184" y="265" width="34" height="28" rx="6"/>
+    <rect x="222" y="265" width="34" height="28" rx="6"/>
+    <rect x="260" y="265" width="34" height="28" rx="6"/>
+    <rect x="298" y="265" width="34" height="28" rx="6"/>
+    <rect x="336" y="265" width="34" height="28" rx="6"/>
+    <rect x="374" y="265" width="34" height="28" rx="6"/>
+  </g>
+  <!-- Patient Resting Comfortably -->
+  <circle cx="148" cy="245" r="24" fill="#FDE68A"/>
+  <path d="M180 250H395C410 250 422 262 422 278V312H180V250Z" fill="#0D9488" opacity="0.22"/>
+  <rect x="175" y="262" width="248" height="58" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <!-- Bed Side Rail -->
+  <rect x="165" y="300" width="220" height="36" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+
+  <!-- Attentive Nurse Adjusting Pillow -->
+  <circle cx="545" cy="185" r="30" fill="#FDE68A"/>
+  <path d="M518 178C520 154 570 154 572 178C558 166 532 166 518 178Z" fill="#0B2545"/>
+  <path d="M500 225C500 210 590 210 590 225L600 395H490L500 225Z" fill="#13315C"/>
+  <path d="M505 245L415 268" stroke="#13315C" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Vital Monitor Stand -->
+  <rect x="640" y="185" width="120" height="86" rx="12" fill="#0B2545"/>
+  <rect x="695" y="271" width="10" height="124" fill="#64748B"/>
+  <rect x="665" y="388" width="70" height="10" rx="5" fill="#475569"/>
+  <text x="658" y="216" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#5EEAD4">SpO₂ 98%</text>
+  <text x="658" y="242" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">HR 72 bpm</text>
+  <path d="M658 256H680L688 244L696 264L704 252H742" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

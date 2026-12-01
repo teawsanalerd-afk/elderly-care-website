@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ติดต่อ นัดเยี่ยมชม และคำถามที่พบบ่อย | กิจวิจาร์ณไลฟ์แคร์</title>
+  <meta name="description" content="ติดต่อศูนย์ดูแลผู้สูงอายุ กิจวิจาร์ณไลฟ์แคร์ นัดหมายเข้าเยี่ยมชมสถานที่ ปรึกษาหัวหน้าพยาบาล 24 ชม. เอกสารแรกรับ และคำถามที่พบบ่อย" />
+  <link rel="icon" type="image/png" href="assets/images/logo-kitwijan.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__group">
+        <span class="topbar__item"><span class="topbar__dot"></span><span data-i18n="topbar.status">ทีมแพทย์และพยาบาลวิชาชีพประจำศูนย์ตลอด 24 ชั่วโมง</span></span>
+        <span class="topbar__item"><span data-i18n="topbar.hotlineLabel">สายด่วนปรึกษาพยาบาล:</span> <a data-config="hotline" href="tel:+66898849450"><strong>089-884-9450</strong></a></span>
+      </div>
+      <div class="topbar__group">
+        <span class="topbar__item">LINE OA: <a data-config="line" href="https://line.me/R/ti/p/@kitwijanlifecare"><strong>@kitwijanlifecare</strong></a></span>
+        <a href="contact.html" class="topbar__item" data-i18n="topbar.tourCta"><strong>นัดเข้าเยี่ยมชมศูนย์ →</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="กิจวิจาร์ณไลฟ์แคร์"><img src="assets/images/logo-kitwijan.png" alt="โลโก้ กิจวิจาร์ณไลฟ์แคร์" class="brand__logo" /><span class="brand__text"><span class="brand__name-th">กิจวิจาร์ณไลฟ์แคร์</span><span class="brand__name-en">KITWICHAN LIFE CARE</span></span></a>
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="index.html" class="nav__link" data-i18n="nav.home">หน้าแรก</a></li>
+        <li><a href="services.html" class="nav__link" data-i18n="nav.services">บริการดูแลและทีมแพทย์</a></li>
+        <li><a href="rooms.html" class="nav__link" data-i18n="nav.rooms">ห้องพักและแพ็กเกจ</a></li>
+        <li><a href="facilities.html" class="nav__link" data-i18n="nav.facilities">มาตรฐานศูนย์และแกลเลอรี</a></li>
+        <li><a href="contact.html" class="nav__link is-active" data-i18n="nav.contact">ติดต่อและนัดเยี่ยมชม</a></li>
+      </ul>
+      <div class="nav__actions">
+        <div class="lang-switch">
+          <button type="button" class="lang-switch__btn is-active" data-lang="th">TH</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+        <a href="#visit-form" class="btn btn--primary btn--sm nav__cta-desktop" data-i18n="nav.cta">ประเมินการดูแลฟรี</a>
+        <button type="button" class="nav__toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav.home">หน้าแรก</a> / <span data-i18n="nav.contact">ติดต่อและนัดเยี่ยมชม</span></div>
+        <span class="eyebrow" data-i18n="cnt.hero.eyebrow">Admissions, Visit Booking &amp; FAQ</span>
+        <h1 class="page-hero__title" data-i18n="cnt.hero.title">ปรึกษาหัวหน้าพยาบาลหรือนัดเยี่ยมชมสถานที่จริง</h1>
+        <p class="page-hero__desc" data-i18n="cnt.hero.desc">
+          ทีมพยาบาลประสานงานพร้อมให้คำปรึกษาเรื่องการย้ายผู้ป่วยจากโรงพยาบาล การประเมินระดับอาการ และพาเยี่ยมชมห้องพักทุกวัน
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Channels + Visit Booking Form -->
+    <section class="section">
+      <div class="container split" style="align-items: start;">
+        <div data-reveal>
+          <span class="eyebrow">ช่องทางติดต่อด่วน 24 ชั่วโมง</span>
+          <h2 class="section-title">ข้อมูลการติดต่อและที่ตั้งศูนย์</h2>
+          <p class="section-subtitle">
+            ตั้งอยู่บนถนนราชพฤกษ์ เดินทางสะดวก มีที่จอดรถสำหรับครอบครัวและจุดจอดรถพยาบาลรับ-ส่งผู้ป่วย
+          </p>
+
+          <div class="schedule-grid" style="margin-top: 1.5rem;">
+            <div class="schedule-row">
+              <div class="schedule-row__time">สายด่วน 24 ชม.</div>
+              <div>
+                <div class="schedule-row__title"><a data-config="hotline" href="tel:+66898849450">089-884-9450</a> / <a data-config="phone" href="tel:+6621189450">02-118-9450</a></div>
+                <div class="schedule-row__desc">ปรึกษาหัวหน้าพยาบาลเพื่อประเมินอาการก่อนเข้าพักได้ทันที</div>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <div class="schedule-row__time">LINE OA</div>
+              <div>
+                <div class="schedule-row__title"><a data-config="line" href="https://line.me/R/ti/p/@kitwijanlifecare">@kitwijanlifecare</a></div>
+                <div class="schedule-row__desc">ส่งใบสรุปประวัติการรักษา (Medical Summary) เพื่อขอใบเสนอราคาได้สะดวก</div>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <div class="schedule-row__time">ที่ตั้งศูนย์</div>
+              <div>
+                <div class="schedule-row__title" data-config="address">88 ถนนราชพฤกษ์ แขวงบางระมาด เขตตลิ่งชัน กรุงเทพมหานคร 10170</div>
+                <div class="schedule-row__desc" data-config="hours">เปิดบริการดูแลตลอด 24 ชม. | เข้าเยี่ยมชมสถานที่ทุกวัน 08:30 – 19:00 น.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillar-box" style="margin-top: 1.75rem;">
+            <h3 class="pillar-box__title">สิ่งที่ต้องเตรียมในวันเข้าพัก (Admissions Checklist)</h3>
+            <ul class="checklist" style="margin-bottom: 0;">
+              <li>สำเนาบัตรประชาชนผู้สูงอายุ และสำเนาบัตรประชาชนญาติผู้รับรอง 1 ท่าน</li>
+              <li>ใบสรุปประวัติการรักษาจากโรงพยาบาล (Discharge Summary) และรายการยาปัจจุบัน</li>
+              <li>ยาประจำตัวที่รับประทานอยู่ต่อเนื่อง และเครื่องแต่งกายที่สวมใส่สบาย 5–7 ชุด</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-card" data-reveal>
+          <h2 style="font-family: var(--font-display); color: var(--navy-900); margin: 0 0 0.4rem;" data-i18n="cnt.form.title">แบบฟอร์มนัดเยี่ยมชมศูนย์และประเมินค่าใช้จ่าย</h2>
+          <p style="color: var(--text-secondary); margin: 0 0 1.5rem; font-size: 0.94rem;" data-i18n="cnt.form.sub">
+            กรอกข้อมูลด้านล่าง ทีมพยาบาลจะติดต่อกลับภายใน 30 นาที
+          </p>
+
+          <form id="visit-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="visit-name">ชื่อ–นามสกุล ผู้ติดต่อ *</label>
+                <input type="text" id="visit-name" class="form-control" placeholder="เช่น คุณสมชาย ใจดี" required />
+              </div>
+              <div class="form-field">
+                <label for="visit-phone">เบอร์โทรศัพท์ติดต่อกลับ *</label>
+                <input type="tel" id="visit-phone" class="form-control" placeholder="08x-xxx-xxxx" required />
+              </div>
+              <div class="form-field">
+                <label for="visit-program">โปรแกรมที่สนใจ</label>
+                <select id="visit-program" class="form-control">
+                  <option value="long-term">ดูแลผู้สูงอายุระยะยาวแบบพักอาศัย (24 ชม.)</option>
+                  <option value="bedridden">ดูแลผู้ป่วยติดเตียงและผู้ป่วยระยะประคับประคอง</option>
+                  <option value="post-hospital">พักฟื้นหลังออกจากโรงพยาบาล</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="visit-room">ประเภทห้องพักที่สนใจ</label>
+                <select id="visit-room" class="form-control">
+                  <option value="">ให้พยาบาลช่วยแนะนำตามอาการ</option>
+                  <option value="ห้องมาตรฐาน">ห้องมาตรฐาน (3–4 เตียง) — 22,000 ฿/ด.</option>
+                  <option value="ห้องกึ่งส่วนตัว">ห้องกึ่งส่วนตัว (2 เตียง) — 28,000 ฿/ด.</option>
+                  <option value="VIP">ห้อง VIP ส่วนตัว — 42,000 ฿/ด.</option>
+                  <option value="ผู้ป่วยติดเตียง">ห้องผู้ป่วยติดเตียง / ประคับประคอง — 48,000 ฿/ด.</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="visit-date">วันที่สะดวกเข้าเยี่ยมชม</label>
+                <input type="date" id="visit-date" class="form-control" />
+              </div>
+              <div class="form-field">
+                <label for="visit-line">LINE ID (ถ้ามี)</label>
+                <input type="text" id="visit-line" class="form-control" placeholder="เช่น @username" />
+              </div>
+              <div class="form-field form-field--full">
+                <label for="visit-notes">อาการเบื้องต้นของผู้สูงอายุ / สิ่งที่ต้องการสอบถาม</label>
+                <textarea id="visit-notes" rows="4" class="form-control" placeholder="ระบุอายุ โรคประจำตัว การช่วยเหลือตัวเอง หรืออุปกรณ์ที่ใช้ เช่น สายให้อาหาร / เครื่องผลิตออกซิเจน"></textarea>
+              </div>
+              <div class="form-field form-field--full">
+                <button type="submit" class="btn btn--primary btn--lg" style="width: 100%;">ส่งข้อมูลนัดเยี่ยมชมศูนย์</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-alert" id="form-alert" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--subtle" id="faq">
+      <div class="container" style="max-width: 900px;">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow" data-i18n="cnt.faq.eyebrow">คำถามที่พบบ่อย (FAQ)</span>
+          <h2 class="section-title" data-i18n="cnt.faq.title">ไขข้อสงสัยก่อนตัดสินใจเข้าพัก</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-item__btn">
+              <span>ศูนย์รับดูแลผู้ป่วยติดเตียงที่มีสายให้อาหาร สายสวนปัสสาวะ หรือเจาะคอหรือไม่?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-item__panel">
+              รับดูแลครับ เรามีพยาบาลวิชาชีพประจำเวรตลอด 24 ชั่วโมงที่เชี่ยวชาญการให้อาหารทางสายยาง (NG Tube / PEG), การดูดเสมหะ (Suction), การดูแลแผลเจาะคอ, การสวนปัสสาวะ และการทำแผลกดทับด้วยเทคนิคปลอดเชื้อ
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn">
+              <span>ญาติสามารถเข้าเยี่ยมได้ช่วงเวลาใดบ้าง?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-item__panel">
+              เปิดให้ครอบครัวเข้าเยี่ยมได้ทุกวัน เวลา 08:30 – 19:00 น. และสำหรับผู้ป่วยระยะประคับประคองในห้อง VIP ส่วนตัว ครอบครัวสามารถประสานขอเข้าดูแลใกล้ชิดเป็นกรณีพิเศษได้ครับ
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn">
+              <span>หากผู้สูงอายุมีอาการฉุกเฉินระหว่างพักอาศัย ศูนย์มีขั้นตอนอย่างไร?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-item__panel">
+              พยาบาลวิชาชีพจะประเมินอาการและปฐมพยาบาลเบื้องต้นทันที (พร้อมออกซิเจนและเครื่องมือช่วยชีวิตพื้นฐาน) จากนั้นรายงานแพทย์ประจำศูนย์และติดต่อญาติเพื่อประสานรถพยาบาลนำส่งโรงพยาบาลตามสิทธิหรือโรงพยาบาลพันธมิตรใกล้ที่สุดโดยเร็ว
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn">
+              <span>ค่าบริการรายเดือนรวมค่าอาหารและค่าซักรีดแล้วหรือยัง?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-item__panel">
+              รวมเรียบร้อยแล้วครับ ทั้งอาหารเฉพาะโรค 3 มื้อ + อาหารว่าง บริการซักรีดทำความสะอาดห้องพัก และพยาบาลดูแล 24 ชม. ยกเว้นค่ายาเฉพาะบุคคล เวชภัณฑ์สิ้นเปลือง (เช่น แพมเพิส สำลี สายยาง) และค่าพบแพทย์นอกสถานที่กรณีส่งตรวจโรงพยาบาล
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer__logo-card"><img src="assets/images/logo-kitwijan.png" alt="Kitwichan Life Care Logo" /><span class="brand__text"><span class="brand__name-th">กิจวิจาร์ณไลฟ์แคร์</span><span class="brand__name-en">KITWICHAN LIFE CARE</span></span></div>
+          <p data-i18n="footer.about">กิจวิจาร์ณไลฟ์แคร์ ศูนย์ดูแลผู้สูงอายุและผู้ป่วยระยะประคับประคองมาตรฐานการแพทย์ 24 ชั่วโมง</p>
+        </div>
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colNav">เมนูหลัก</h3>
+          <ul class="footer__links">
+            <li><a href="index.html" data-i18n="nav.home">หน้าแรก</a></li>
+            <li><a href="services.html" data-i18n="nav.services">บริการดูแลและทีมแพทย์</a></li>
+            <li><a href="rooms.html" data-i18n="nav.rooms">ห้องพักและแพ็กเกจ</a></li>
+            <li><a href="facilities.html" data-i18n="nav.facilities">มาตรฐานศูนย์และแกลเลอรี</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">ติดต่อและนัดเยี่ยมชม</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colServices">บริการเฉพาะทาง</h3>
+          <ul class="footer__links">
+            <li><a href="services.html#residential">ดูแลผู้สูงอายุระยะยาว 24 ชม.</a></li>
+            <li><a href="services.html#palliative">ดูแลผู้ป่วยติดเตียงและประคับประคอง</a></li>
+            <li><a href="rooms.html#cost-estimator">คำนวณค่าใช้จ่ายรายเดือน</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colContact">ศูนย์ประสานงาน 24 ชั่วโมง</h3>
+          <ul class="footer__links">
+            <li>โทรศัพท์: <a data-config="phone" href="tel:+6621189450">02-118-9450</a></li>
+            <li>สายด่วนพยาบาล: <a data-config="hotline" href="tel:+66898849450">089-884-9450</a></li>
+            <li>LINE OA: <a data-config="line" href="https://line.me/R/ti/p/@kitwijanlifecare">@kitwijanlifecare</a></li>
+            <li data-config="address">88 ถนนราชพฤกษ์ แขวงบางระมาด เขตตลิ่งชัน กรุงเทพมหานคร 10170</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.rights">© 2569 กิจวิจาร์ณไลฟ์แคร์ (Kitwichan Life Care). สงวนลิขสิทธิ์.</span>
+        <span data-config="hours">เปิดบริการดูแลตลอด 24 ชม. | เข้าเยี่ยมชมสถานที่ทุกวัน 08:30 – 19:00 น.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick-fab">
+    <a data-config="line" href="https://line.me/R/ti/p/@kitwijanlifecare" class="quick-fab__btn quick-fab__btn--line" target="_blank" rel="noopener">LINE ปรึกษาพยาบาล</a>
+    <a data-config="hotline" href="tel:+66898849450" class="quick-fab__btn quick-fab__btn--call">โทร 089-884-9450</a>
+  </div>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="0" y="390" width="800" height="110" fill="#E2E8F0"/>
+  <!-- Large Sunlit Windows -->
+  <rect x="60" y="42" width="290" height="185" rx="10" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="450" y="42" width="290" height="185" rx="10" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Wall Handrail -->
+  <rect x="40" y="248" width="720" height="10" rx="5" fill="#94A3B8" opacity="0.5"/>
+
+  <!-- Bed 1 (Left) -->
+  <rect x="75" y="265" width="265" height="125" rx="12" fill="#FFFFFF" stroke="#0B2545" stroke-width="2.5"/>
+  <rect x="85" y="242" width="16" height="148" rx="6" fill="#0B2545"/>
+  <rect x="95" y="280" width="230" height="62" rx="8" fill="#F0FDFA"/>
+  <rect x="245" y="280" width="80" height="62" rx="6" fill="#0D9488"/>
+  <circle cx="118" cy="222" r="10" fill="#14B8A6"/>
+
+  <!-- Central Privacy Curtain Track & Curtain -->
+  <line x1="400" y1="20" x2="400" y2="390" stroke="#0D9488" stroke-width="4" stroke-dasharray="8 6"/>
+  <rect x="378" y="40" width="44" height="310" rx="14" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5" opacity="0.85"/>
+
+  <!-- Bed 2 (Right) -->
+  <rect x="460" y="265" width="265" height="125" rx="12" fill="#FFFFFF" stroke="#0B2545" stroke-width="2.5"/>
+  <rect x="699" y="242" width="16" height="148" rx="6" fill="#0B2545"/>
+  <rect x="475" y="280" width="230" height="62" rx="8" fill="#F0FDFA"/>
+  <rect x="475" y="280" width="80" height="62" rx="6" fill="#0D9488"/>
+  <circle cx="682" cy="222" r="10" fill="#14B8A6"/>
+
+  <!-- Badge -->
+  <rect x="275" y="420" width="250" height="44" rx="22" fill="#0B2545"/>
+  <text x="310" y="447" font-family="Prompt, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Semi-Private &amp; Standard Suites</text>
+</svg>

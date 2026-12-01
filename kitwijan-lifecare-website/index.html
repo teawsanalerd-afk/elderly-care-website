@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์ (Kitwichan Life Care) | จ.ขอนแก่น</title>
+  <meta name="description" content="ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์ จ.ขอนแก่น ดูแลผู้สูงอายุ ผู้ป่วยติดเตียง พักฟื้นหลังผ่าตัด อัมพฤกษ์ อัมพาต สายยาง เจาะคอ แผลกดทับ อัลไซเมอร์ ตลอด 24 ชม. ผ่านการรับรองมาตรฐานกระทรวงสาธารณสุข" />
+  <link rel="icon" type="image/png" href="assets/images/logo-kitwijan.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Top Clinical Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__group">
+        <span class="topbar__item">
+          <span class="topbar__dot"></span>
+          <span data-i18n="topbar.status">ผ่านการรับรองมาตรฐานกระทรวงสาธารณสุข • อ.เมืองขอนแก่น</span>
+        </span>
+        <span class="topbar__item">
+          <span data-i18n="topbar.hotlineLabel">โทรสอบถาม:</span>
+          <a data-config="phone" href="tel:+66932286141"><strong>093-228-6141</strong></a> /
+          <a data-config="hotline" href="tel:+66629154661"><strong>062-915-4661</strong></a>
+        </span>
+      </div>
+      <div class="topbar__group">
+        <span class="topbar__item">LINE: <a data-config="line" href="https://line.me/ti/p/~kitwichan_admin" target="_blank" rel="noopener"><strong>kitwichan_admin</strong></a></span>
+        <a href="contact.html" class="topbar__item" data-i18n="topbar.tourCta"><strong>นัดเข้าเยี่ยมชมศูนย์ →</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์">
+        <img src="assets/images/logo-kitwijan.png" alt="โลโก้ ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์ Kitwichan Life Care" class="brand__logo" />
+        <span class="brand__text">
+          <span class="brand__name-th">กิจวิจารณ์ไลฟ์แคร์</span>
+          <span class="brand__name-en">KITWICHAN LIFE CARE</span>
+        </span>
+      </a>
+
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="index.html" class="nav__link is-active" data-i18n="nav.home">หน้าแรก</a></li>
+        <li><a href="services.html" class="nav__link" data-i18n="nav.services">บริการดูแลและทีมแพทย์</a></li>
+        <li><a href="rooms.html" class="nav__link" data-i18n="nav.rooms">ห้องพักและอัตราค่าบริการ</a></li>
+        <li><a href="facilities.html" class="nav__link" data-i18n="nav.facilities">ภาพสถานที่และสิ่งอำนวยความสะดวก</a></li>
+        <li><a href="contact.html" class="nav__link" data-i18n="nav.contact">ติดต่อและที่ตั้งศูนย์</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang="th">TH</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm nav__cta-desktop" data-i18n="nav.cta">สอบถามเพิ่มเติม</a>
+        <button type="button" class="nav__toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div data-reveal>
+          <span class="eyebrow" data-i18n="home.hero.eyebrow">ผ่านการรับรองมาตรฐานจากกระทรวงสาธารณสุข • จ.ขอนแก่น</span>
+          <h1 class="hero__title" data-i18n="home.hero.title">ดูแลดุจญาติมิตร <span>เอื้อคุณภาพชีวิต แด่คนที่คุณรัก</span></h1>
+          <p class="hero__desc" data-i18n="home.hero.desc">
+            ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์ (Kitwichan Life Care) อ.เมืองขอนแก่น พร้อมให้บริการดูแลผู้สูงอายุ ผู้ป่วยติดเตียง ผู้ป่วยระยะพักฟื้นหลังการผ่าตัด อัมพฤกษ์ อัมพาต ผู้ป่วยให้อาหารทางสายยาง เจาะคอ ใส่สายสวนปัสสาวะ แผลกดทับ และอัลไซเมอร์ บริหารงานโดยทีมแพทย์ พยาบาลวิชาชีพ และบุคลากรสาธารณสุข
+          </p>
+          <div class="hero__cta">
+            <a href="contact.html" class="btn btn--primary btn--lg" data-i18n="home.hero.btnPrimary">นัดเยี่ยมชมสถานที่จริง</a>
+            <a href="rooms.html" class="btn btn--outline btn--lg" data-i18n="home.hero.btnSecondary">ดูห้องพักและอัตราค่าบริการ</a>
+          </div>
+          <div class="hero__trust">
+            <div>
+              <div class="trust-stat__value tabular-nums" data-i18n="home.hero.stat1Val">18,000 ฿/ด.</div>
+              <div class="trust-stat__label" data-i18n="home.hero.stat1Lbl">ห้องพักรวม ราคาเริ่มต้นต่อเดือน</div>
+            </div>
+            <div>
+              <div class="trust-stat__value tabular-nums" data-i18n="home.hero.stat2Val">700 ฿/วัน</div>
+              <div class="trust-stat__label" data-i18n="home.hero.stat2Lbl">บริการดูแลรายวันเริ่มต้น</div>
+            </div>
+            <div>
+              <div class="trust-stat__value tabular-nums" data-i18n="home.hero.stat3Val">24 ชั่วโมง</div>
+              <div class="trust-stat__label" data-i18n="home.hero.stat3Lbl">ทีมแพทย์ พยาบาลวิชาชีพดูแลใกล้ชิด</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <div class="hero__frame">
+            <img src="assets/images/real-exterior.jpg" alt="ด้านหน้าศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ ไลฟ์ แคร์ จังหวัดขอนแก่น" />
+          </div>
+          <div class="hero__floating-card">
+            <img src="assets/images/logo-kitwijan.png" alt="โลโก้ กิจวิจารณ์ไลฟ์แคร์" class="hero__badge-logo" />
+            <div>
+              <div class="hero__floating-title" data-i18n="home.hero.badgeTitle">รับรองมาตรฐานกระทรวงสาธารณสุข</div>
+              <div class="hero__floating-sub" data-i18n="home.hero.badgeSub">สะอาด ปลอดภัย ใกล้สถานพยาบาลชั้นนำของขอนแก่น</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Clinical Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow" data-i18n="home.pillars.eyebrow">การดูแลสุขภาพผู้สูงอายุแบบองค์รวมทั้งกายและจิตใจ</span>
+          <h2 class="section-title" data-i18n="home.pillars.title">ข้อดีข้อเด่นและบริการเฉพาะทางของเรา</h2>
+          <p class="section-subtitle" data-i18n="home.pillars.sub">
+            เราให้คำมั่นในการบริการผู้สูงอายุเปรียบเสมือนเป็นบุคคลในครอบครัว พร้อมดูแลทั้งผู้สูงอายุที่ช่วยเหลือตัวเองไม่ได้และผู้ป่วยที่ต้องการการดูแลทางการแพทย์อย่างใกล้ชิด
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/images/real-ward-1.jpg" alt="ห้องพักดูแลผู้สูงอายุระยะยาวและผู้ป่วยระยะพักฟื้น กิจวิจารณ์ไลฟ์แคร์" />
+              <span class="card__tag" data-i18n="home.pillar1.tag">ดูแลระยะยาว &amp; พักฟื้น</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="home.pillar1.title">ดูแลผู้สูงอายุ ระยะพักฟื้น อัมพฤกษ์ อัมพาต และอัลไซเมอร์</h3>
+              <p class="card__text" data-i18n="home.pillar1.desc">
+                เหมาะสำหรับคุณพ่อคุณแม่หรือผู้สูงอายุที่ช่วยเหลือตัวเองไม่ได้ หรือไม่มีผู้ดูแลที่บ้าน ต้องการสถานที่ที่เป็นเหมือนบ้านและมีคนดูแลตลอด 24 ชั่วโมง
+              </p>
+              <ul class="checklist">
+                <li data-i18n="home.pillar1.li1">ดูแลผู้ป่วยระยะพักฟื้นหลังการผ่าตัด และผู้ป่วยอัมพฤกษ์ อัมพาต</li>
+                <li data-i18n="home.pillar1.li2">ดูแลผู้ป่วยอัลไซเมอร์ ภาวะสมองเสื่อม และโรคเรื้อรังต่างๆ อย่างใกล้ชิด</li>
+                <li data-i18n="home.pillar1.li3">บรรยากาศสะอาด สว่าง ปลอดภัย ใกล้สถานพยาบาลชั้นนำของจังหวัดขอนแก่น</li>
+              </ul>
+              <div class="card__footer">
+                <a href="services.html#residential" class="btn btn--outline btn--sm" data-i18n="home.pillar1.link">ดูรายละเอียดบริการทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/images/real-ward-2.jpg" alt="การดูแลผู้ป่วยติดเตียงและหัตถการทางการแพทย์ กิจวิจารณ์ไลฟ์แคร์" />
+              <span class="card__tag" data-i18n="home.pillar2.tag">ผู้ป่วยติดเตียง &amp; หัตถการ</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-i18n="home.pillar2.title">ดูแลผู้ป่วยติดเตียงและผู้ป่วยที่ต้องดูแลใกล้ชิด 24 ชม.</h3>
+              <p class="card__text" data-i18n="home.pillar2.desc">
+                ให้บริการดูแลทางการแพทย์และพยาบาลอย่างใกล้ชิดโดยทีมแพทย์ พยาบาลวิชาชีพ และบุคลากรด้านสาธารณสุขตลอด 24 ชั่วโมง
+              </p>
+              <ul class="checklist">
+                <li data-i18n="home.pillar2.li1">ดูแลผู้ป่วยให้อาหารทางสายยาง ใส่สายสวนปัสสาวะ เจาะคอ และให้ออกซิเจน</li>
+                <li data-i18n="home.pillar2.li2">ดูแลผู้ป่วยที่มีแผลกดทับ ทำแผลปลอดเชื้อ และป้องกันภาวะแทรกซ้อน</li>
+                <li data-i18n="home.pillar2.li3">เตียงผู้ป่วยปรับระดับพร้อมเสาน้ำเกลือและอุปกรณ์ทางการแพทย์ที่จำเป็น</li>
+              </ul>
+              <div class="card__footer">
+                <a href="services.html#palliative" class="btn btn--outline btn--sm" data-i18n="home.pillar2.link">ดูรายละเอียดการดูแลผู้ป่วยติดเตียง →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities & Safety Highlights -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow" data-i18n="home.std.eyebrow">จุดเด่นและสิ่งอำนวยความสะดวกภายในศูนย์</span>
+          <h2 class="section-title" data-i18n="home.std.title">สะอาด ปลอดภัย พร้อมสิ่งอำนวยความสะดวกครบครัน</h2>
+          <p class="section-subtitle" data-i18n="home.std.sub">
+            จัดเตรียมอุปกรณ์พื้นฐานในห้องพักและระบบความปลอดภัยเฉพาะทางสำหรับผู้สูงอายุและผู้มีภาวะพึ่งพิง
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="pillar-box" data-reveal>
+            <div class="pillar-box__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><rect x="4" y="4" width="16" height="16" rx="4"/></svg>
+            </div>
+            <h3 class="pillar-box__title" data-i18n="home.std1.title">บริหารโดยทีมแพทย์และพยาบาล</h3>
+            <p class="pillar-box__desc" data-i18n="home.std1.desc">ดูแลบริหารโดยทีมแพทย์ พยาบาลวิชาชีพ และบุคลากรสาธารณสุข ผ่านการรับรองมาตรฐานกระทรวงสาธารณสุข</p>
+          </div>
+
+          <div class="pillar-box" data-reveal>
+            <div class="pillar-box__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M12 18v2"/></svg>
+            </div>
+            <h3 class="pillar-box__title" data-i18n="home.std2.title">สิ่งอำนวยความสะดวกครบครัน</h3>
+            <p class="pillar-box__desc" data-i18n="home.std2.desc">เครื่องปรับอากาศ (แอร์), เครื่องทำน้ำอุ่น, พัดลม, ตู้เย็น และชั้นวางของส่วนตัวประจำเตียง</p>
+          </div>
+
+          <div class="pillar-box" data-reveal>
+            <div class="pillar-box__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="pillar-box__title" data-i18n="home.std3.title">ระบบกริ่งฉุกเฉิน &amp; ห้องน้ำนิรภัย</h3>
+            <p class="pillar-box__desc" data-i18n="home.std3.desc">ติดตั้งปุ่มกดกริ่งขอความช่วยเหลือ (Bell Pusher) และราวจับสแตนเลสทั้งโซนชักโครกและอาบน้ำ</p>
+          </div>
+
+          <div class="pillar-box" data-reveal>
+            <div class="pillar-box__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3 class="pillar-box__title" data-i18n="home.std4.title">ทำเลดี อ.เมืองขอนแก่น</h3>
+            <p class="pillar-box__desc" data-i18n="home.std4.desc">ตั้งอยู่ที่ 428 ม.16 อ.เมืองขอนแก่น จ.ขอนแก่น 40000 ใกล้สถานพยาบาลชั้นนำของจังหวัด</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Room Tiers Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow" data-i18n="home.rooms.eyebrow">รูปแบบห้องพักและอัตราค่าบริการ</span>
+          <h2 class="section-title" data-i18n="home.rooms.title">ห้องพักหลากหลายรูปแบบ ราคาเริ่มต้น 18,000 บาท/เดือน</h2>
+          <p class="section-subtitle" data-i18n="home.rooms.sub">
+            มีบริการทั้งห้องพักรวม (เริ่มต้น 18,000 บาท/เดือน หรือดูแลรายวันเริ่มต้น 700 บาท/วัน), ห้องพักคู่ และห้องพักเดี่ยว
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card room-card room-card--featured" data-reveal>
+            <span class="room-card__ribbon">ราคาเริ่มต้นโปร่งใส</span>
+            <div class="card__media">
+              <img src="assets/images/real-ward-wide.jpg" alt="ห้องพักรวม ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์" />
+              <span class="card__tag">ห้องพักรวม • Shared Ward</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">ห้องพักรวม (รายเดือน / รายวัน)</h3>
+              <div class="price-block">
+                <span class="price-block__amount tabular-nums">18,000</span>
+                <span class="price-block__unit">บาท / เดือน (เริ่มต้น) • รายวันเริ่มต้น 700 บาท/วัน</span>
+              </div>
+              <ul class="checklist">
+                <li>โถงห้องพักกว้างขวาง โปร่งสบาย พื้นไม้ลายสะอาดตา</li>
+                <li>เครื่องปรับอากาศ พัดลม ตู้เก็บของส่วนตัว และเตียงผู้ป่วยมาตรฐาน</li>
+                <li>ทีมแพทย์ พยาบาลวิชาชีพ และผู้ดูแลประจำตลอด 24 ชม.</li>
+              </ul>
+              <div class="card__footer">
+                <a href="rooms.html" class="btn btn--primary btn--sm">ดูรายละเอียดและวางแผนค่าใช้จ่าย</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card room-card" data-reveal>
+            <div class="card__media">
+              <img src="assets/images/real-ward-1.jpg" alt="ห้องพักคู่ กิจวิจารณ์ไลฟ์แคร์" />
+              <span class="card__tag">ห้องพักคู่ • Double-Bed</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">ห้องพักคู่ (Double-Bed)</h3>
+              <div class="price-block">
+                <span class="price-block__amount" style="font-size: 1.45rem;">สอบถามเพิ่มเติม</span>
+                <span class="price-block__unit">093-228-6141 / 062-915-4661</span>
+              </div>
+              <ul class="checklist">
+                <li>เป็นสัดส่วนยิ่งขึ้น เตียงผู้ป่วยปรับระดับพร้อมเสาน้ำเกลือ</li>
+                <li>หน้าต่างรับแสงธรรมชาติ พร้อมผ้าม่านและเครื่องปรับอากาศ</li>
+                <li>เหมาะสำหรับผู้สูงอายุที่ต้องการความสงบและมีเพื่อนร่วมห้อง</li>
+              </ul>
+              <div class="card__footer">
+                <a href="contact.html" class="btn btn--outline btn--sm">สอบถามราคาห้องพักคู่</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card room-card" data-reveal>
+            <div class="card__media">
+              <img src="assets/images/real-single-bed.jpg" alt="ห้องพักเดี่ยว กิจวิจารณ์ไลฟ์แคร์" />
+              <span class="card__tag">ห้องพักเดี่ยว • Single-Bed</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">ห้องพักเดี่ยว (Single-Bed)</h3>
+              <div class="price-block">
+                <span class="price-block__amount" style="font-size: 1.45rem;">สอบถามเพิ่มเติม</span>
+                <span class="price-block__unit">LINE: kitwichan_admin</span>
+              </div>
+              <ul class="checklist">
+                <li>ความเป็นส่วนตัวสูง พร้อมเตียงผู้ป่วยปรับระดับและตู้ลิ้นชักส่วนตัว</li>
+                <li>แอร์ พัดลมติดผนัง หน้าต่างม่านทึบแสง และพื้นที่ดูแลใกล้ชิด</li>
+                <li>เหมาะสำหรับผู้ป่วยติดเตียง ระยะพักฟื้น หรือผู้ที่ต้องการความเงียบสงบ</li>
+              </ul>
+              <div class="card__footer">
+                <a href="contact.html" class="btn btn--navy btn--sm">สอบถามราคาห้องพักเดี่ยว</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;" data-reveal>
+          <a href="rooms.html#cost-estimator" class="btn btn--navy btn--lg" data-i18n="home.rooms.ctaAll">ดูตารางอัตราค่าบริการและสิ่งอำนวยความสะดวกทั้งหมด →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message From Our Center & Team -->
+    <section class="section section--subtle">
+      <div class="container split">
+        <div class="split__media" data-reveal>
+          <img src="assets/images/real-team-poster.jpg" alt="ทีมบุคลากรศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ ไลฟ์ แคร์" />
+        </div>
+        <div data-reveal>
+          <span class="eyebrow" data-i18n="home.team.eyebrow">ข้อความจากศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์</span>
+          <h2 class="section-title" data-i18n="home.team.title">“ดูแลดุจญาติมิตร เอื้อคุณภาพชีวิต แด่คนที่คุณรัก”</h2>
+          <p class="section-subtitle" data-i18n="home.team.desc">
+            เรามุ่งเน้นการดูแลสุขภาพผู้สูงอายุแบบองค์รวมทั้งกายและจิตใจ และให้คำมั่นในการบริการผู้สูงอายุเปรียบเสมือนเป็นบุคคลในครอบครัว ดูแลบริหารโดยทีมแพทย์ พยาบาลวิชาชีพ และบุคลากรสาธารณสุข
+          </p>
+          <ul class="checklist" style="margin-top: 1.5rem;">
+            <li data-i18n="home.team.li1">สะอาด ปลอดภัย ใกล้สถานพยาบาลชั้นนำของจังหวัดขอนแก่น</li>
+            <li data-i18n="home.team.li2">ผ่านการรับรองมาตรฐานจากกระทรวงสาธารณสุข</li>
+            <li data-i18n="home.team.li3">ติดต่อสอบถามได้โดยตรงที่ 093-228-6141, 062-915-4661 หรือ LINE: kitwichan_admin</li>
+          </ul>
+          <a href="services.html" class="btn btn--primary" data-i18n="home.team.btn">ดูบริการและข้อมูลทีมดูแลเพิ่มเติม</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div>
+            <h2 class="cta-banner__title" data-i18n="cta.title">ปรึกษาหรือนัดเข้าเยี่ยมชมศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์</h2>
+            <p class="cta-banner__desc" data-i18n="cta.desc">
+              ติดต่อสอบถามห้องพักว่าง (ห้องพักรวมเริ่มต้น 18,000 บาท/เดือน, รายวันเริ่มต้น 700 บาท/วัน, ห้องพักคู่, ห้องพักเดี่ยว) ได้ทุกวัน
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn--primary btn--lg" data-i18n="cta.btnTour">ติดต่อและนัดเยี่ยมชม</a>
+            <a href="rooms.html" class="btn btn--ghost-light btn--lg" data-i18n="cta.btnCalc">ดูห้องพักและอัตราค่าบริการ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer__logo-card">
+            <img src="assets/images/logo-kitwijan.png" alt="Kitwichan Life Care Logo" />
+            <span class="brand__text">
+              <span class="brand__name-th">กิจวิจารณ์ไลฟ์แคร์</span>
+              <span class="brand__name-en">KITWICHAN LIFE CARE</span>
+            </span>
+          </div>
+          <p data-i18n="footer.about">
+            ศูนย์ดูแลผู้สูงอายุหรือผู้มีภาวะพึ่งพิง กิจวิจารณ์ไลฟ์แคร์ จ.ขอนแก่น ผ่านการรับรองมาตรฐานจากกระทรวงสาธารณสุข ดูแลดุจญาติมิตร เอื้อคุณภาพชีวิต แด่คนที่คุณรัก
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colNav">เมนูหลัก</h3>
+          <ul class="footer__links">
+            <li><a href="index.html" data-i18n="nav.home">หน้าแรก</a></li>
+            <li><a href="services.html" data-i18n="nav.services">บริการดูแลและทีมแพทย์</a></li>
+            <li><a href="rooms.html" data-i18n="nav.rooms">ห้องพักและอัตราค่าบริการ</a></li>
+            <li><a href="facilities.html" data-i18n="nav.facilities">ภาพสถานที่และสิ่งอำนวยความสะดวก</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">ติดต่อและที่ตั้งศูนย์</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colServices">บริการของเรา</h3>
+          <ul class="footer__links">
+            <li><a href="services.html#residential">ผู้สูงอายุ &amp; ผู้ป่วยระยะพักฟื้น</a></li>
+            <li><a href="services.html#palliative">ผู้ป่วยติดเตียง สายยาง เจาะคอ</a></li>
+            <li><a href="services.html#palliative">ผู้ป่วยอัลไซเมอร์ สมองเสื่อม แผลกดทับ</a></li>
+            <li><a href="rooms.html">ห้องพักรวมเริ่มต้น 18,000 ฿/ด.</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__title" data-i18n="footer.colContact">ช่องทางติดต่อ</h3>
+          <ul class="footer__links">
+            <li>โทรศัพท์: <a data-config="phone" href="tel:+66932286141">093-228-6141</a> / <a data-config="hotline" href="tel:+66629154661">062-915-4661</a></li>
+            <li>LINE ID: <a data-config="line" href="https://line.me/ti/p/~kitwichan_admin" target="_blank" rel="noopener">kitwichan_admin</a></li>
+            <li>อีเมล: <a data-config="email" href="mailto:kitwichanlifecare@gmail.com">kitwichanlifecare@gmail.com</a></li>
+            <li>Facebook: <a data-config="facebook" href="https://www.facebook.com/KitwichanLifeCare/" target="_blank" rel="noopener">Kitwichan Life Care (กิจวิจารณ์ ไลฟ์ แคร์)</a></li>
+            <li>ที่อยู่: <span data-config="address">428 ม.16 อำเภอเมืองขอนแก่น จังหวัดขอนแก่น 40000</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.rights">© 2569 ศูนย์ดูแลผู้สูงอายุ กิจวิจารณ์ไลฟ์แคร์ (Kitwichan Life Care). สงวนลิขสิทธิ์.</span>
+        <span data-config="hours">ดูแลตลอด 24 ชม. • สะอาด ปลอดภัย ใกล้สถานพยาบาลชั้นนำของจังหวัดขอนแก่น</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Contact Buttons -->
+  <div class="quick-fab" aria-label="Quick Contact">
+    <a data-config="line" href="https://line.me/ti/p/~kitwichan_admin" class="quick-fab__btn quick-fab__btn--line" target="_blank" rel="noopener">LINE kitwichan_admin</a>
+    <a data-config="hotline" href="tel:+66932286141" class="quick-fab__btn quick-fab__btn--call">โทร 093-228-6141</a>
+  </div>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

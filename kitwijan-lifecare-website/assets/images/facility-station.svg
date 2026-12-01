@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <!-- Wide Clinical Corridor Back Wall -->
+  <rect x="0" y="370" width="800" height="130" fill="#E2E8F0"/>
+  <rect x="40" y="215" width="720" height="12" rx="6" fill="#CBD5E1"/>
+
+  <!-- Telemetry Wall Displays -->
+  <rect x="235" y="55" width="330" height="125" rx="14" fill="#0B2545"/>
+  <rect x="255" y="75" width="135" height="85" rx="8" fill="#13315C"/>
+  <rect x="410" y="75" width="135" height="85" rx="8" fill="#13315C"/>
+  <text x="270" y="102" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#5EEAD4">NURSE CALL</text>
+  <text x="270" y="128" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">ALL CLEAR</text>
+  <path d="M425 130H450L460 105L472 142L484 118H530" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Curved Central Nurse Station Desk -->
+  <path d="M125 255H675C695 255 710 270 710 290V370H90V290C90 270 105 255 125 255Z" fill="#0B2545"/>
+  <rect x="90" y="255" width="620" height="22" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="130" y="295" width="540" height="6" rx="3" fill="#14B8A6"/>
+  <text x="275" y="335" font-family="Prompt, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">24/7 CENTRAL NURSING STATION</text>
+
+  <!-- Nurse At Station -->
+  <circle cx="400" cy="195" r="24" fill="#FDE68A"/>
+  <path d="M366 228C366 216 434 216 434 228V255H366V228Z" fill="#0D9488"/>
+
+  <!-- Indoor Plants -->
+  <rect x="52" y="305" width="44" height="65" rx="8" fill="#CBD5E1"/>
+  <circle cx="74" cy="285" r="28" fill="#0D9488" opacity="0.8"/>
+  <rect x="704" y="305" width="44" height="65" rx="8" fill="#CBD5E1"/>
+  <circle cx="726" cy="285" r="28" fill="#14B8A6" opacity="0.8"/>
+</svg>

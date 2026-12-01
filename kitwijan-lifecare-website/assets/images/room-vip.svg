@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <!-- Accent Wood & Clinical Wall Panel -->
+  <rect x="0" y="0" width="800" height="390" fill="#FFFFFF"/>
+  <rect x="45" y="45" width="330" height="295" rx="14" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <!-- Floor-to-Ceiling Garden Window -->
+  <rect x="430" y="32" width="325" height="330" rx="14" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="2"/>
+  <ellipse cx="545" cy="275" rx="70" ry="85" fill="#14B8A6" opacity="0.35"/>
+  <ellipse cx="660" cy="255" rx="85" ry="105" fill="#0D9488" opacity="0.28"/>
+  <line x1="592" y1="32" x2="592" y2="362" stroke="#FFFFFF" stroke-width="5"/>
+
+  <!-- Non-slip Warm Floor -->
+  <rect x="0" y="385" width="800" height="115" fill="#E2E8F0"/>
+
+  <!-- VIP Electric Bed Styled Like Boutique Suite -->
+  <rect x="75" y="210" width="310" height="175" rx="14" fill="#0B2545"/>
+  <rect x="90" y="235" width="280" height="115" rx="10" fill="#FFFFFF"/>
+  <!-- Pillows & Teal Throw Runner -->
+  <rect x="115" y="215" width="90" height="38" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="235" y="215" width="90" height="38" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="90" y="305" width="280" height="45" rx="6" fill="#0D9488"/>
+  <!-- Bedside Nurse Call & Smart Lamp -->
+  <rect x="398" y="275" width="52" height="110" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="424" cy="296" r="6" fill="#14B8A6"/>
+  <path d="M412 248H436L430 275H418L412 248Z" fill="#0B2545"/>
+
+  <!-- Visitor Sofa + HEPA Air Purifier -->
+  <rect x="495" y="295" width="165" height="90" rx="16" fill="#13315C"/>
+  <rect x="510" y="328" width="135" height="57" rx="10" fill="#1D4479"/>
+  <!-- HEPA Purifier -->
+  <rect x="688" y="275" width="56" height="110" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="716" cy="308" r="12" fill="#CCFBF1"/>
+  <text x="698" y="346" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" fill="#0B2545">HEPA</text>
+
+  <!-- Suite Label -->
+  <rect x="64" y="64" width="215" height="40" rx="10" fill="#0B2545"/>
+  <text x="82" y="89" font-family="Prompt, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">VIP Private Clinical Suite</text>
+</svg>

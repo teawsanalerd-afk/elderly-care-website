@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F0FDFA"/>
+  <!-- Clinic Atrium Background -->
+  <rect x="50" y="40" width="700" height="440" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="90" y="75" width="620" height="200" rx="14" fill="#E0F2FE" opacity="0.55"/>
+
+  <!-- Physician (Center) -->
+  <circle cx="400" cy="205" r="46" fill="#FDE68A"/>
+  <path d="M356 196C358 158 442 158 444 196C426 176 374 176 356 196Z" fill="#0B2545"/>
+  <path d="M320 278C320 250 480 250 480 278L495 480H305L320 278Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M372 258L400 320L428 258" fill="#0B2545"/>
+  <!-- Stethoscope -->
+  <path d="M362 258C356 300 375 335 400 335C425 335 444 300 438 258" stroke="#0D9488" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="400" cy="355" r="10" fill="#0B2545"/>
+
+  <!-- Registered Nurse Left -->
+  <circle cx="215" cy="235" r="40" fill="#FDE68A"/>
+  <path d="M178 228C180 194 250 194 252 228C236 212 194 212 178 228Z" fill="#0B2545"/>
+  <path d="M148 298C148 274 282 274 282 298L292 480H138L148 298Z" fill="#0D9488"/>
+  <rect x="190" y="340" width="50" height="62" rx="6" fill="#FFFFFF" stroke="#0B2545" stroke-width="2"/>
+
+  <!-- Senior Nurse / Physiotherapist Right -->
+  <circle cx="585" cy="235" r="40" fill="#FDE68A"/>
+  <path d="M548 228C550 194 620 194 622 228C606 212 564 212 548 228Z" fill="#0B2545"/>
+  <path d="M518 298C518 274 652 274 652 298L662 480H508L518 298Z" fill="#13315C"/>
+  <rect x="556" y="335" width="58" height="24" rx="6" fill="#5EEAD4"/>
+
+  <!-- Bottom Team Banner -->
+  <rect x="120" y="495" width="560" height="66" rx="16" fill="#0B2545"/>
+  <text x="175" y="526" font-family="Prompt, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">ทีมแพทย์ พยาบาลวิชาชีพ และนักบริบาล 24 ชม.</text>
+  <text x="235" y="548" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="#5EEAD4">KITWICHAN LIFE CARE CLINICAL TEAM</text>
+</svg>
